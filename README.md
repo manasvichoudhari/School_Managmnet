@@ -98,8 +98,10 @@ You can use the following student login credentials to access the student panel:
 
 2. Open your web browser and access the project by entering the URL, e.g., [http://localhost:3000](http://localhost:3000) 
 
-You have now successfully run the EduQuest project.
+You have now successfully run the SwiftLearn project.
 
 
 ## License
+
+manasvichoudhari
 
